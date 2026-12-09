@@ -1,11 +1,11 @@
 # X AI membership deal watch
 
-Monitor X for posts about free or discounted AI memberships, trials, credits and programs (ChatGPT Plus/Pro, Claude, Gemini/Google AI Pro, Grok, Codex, API credits), verify each find, and notify the user only about new offers they can actually claim. Runs on the agent's cloud computer every 10 minutes; uses no user device data or bandwidth.
+Monitor X for posts about free or discounted AI memberships, trials, credits and programs (ChatGPT Plus/Pro, Claude, Gemini/Google AI Pro, Grok, Codex, API credits), verify each find, and notify the user only about new offers they can actually claim. Runs on the agent's cloud computer every 2 hours; uses no user device data or bandwidth.
 
 ## Cadence and load discipline
 
-- Check every 10 minutes, but keep each run light: rotate keyword groups across runs instead of running every query every time (e.g. ChatGPT/Claude one run, Gemini/Grok/Codex the next, Chinese deal terms the next), so no single source is hammered.
-- Look back about 15 minutes (slightly more than the cadence) to avoid gaps; dedupe handles overlap.
+- Check every 2 hours, but keep each run light: rotate keyword groups across runs instead of running every query every time (e.g. ChatGPT/Claude one run, Gemini/Grok/Codex the next, Chinese deal terms the next), so no single source is hammered.
+- Look back about 3 hours (slightly more than the cadence) to avoid gaps; dedupe handles overlap.
 - If a source rate-limits or blocks (HTTP 403/429), note it in the log, switch to fallback routes for that run, and do not retry the blocked route repeatedly within the same run.
 
 ## Search routes (use several; X often blocks direct access)
