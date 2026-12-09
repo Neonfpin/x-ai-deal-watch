@@ -1,0 +1,5 @@
+name: "x_ai_deal_watch"
+title: "X AI membership deal watch"
+description: "Monitor X every 2 hours for free AI membership, trial and credit offers, verify eligibility against official terms, and notify only about new offers the user can actually claim."
+category: "Work and knowledge"
+include_in_prompt: true
